@@ -1,0 +1,23 @@
+{
+  "name": "CornerRepair H1 | prospective single-stage comparison",
+  "dated": "2026-12-28",
+  "development_audit_sha256": "c03aff15607fa8e1f3d27b7c9c87fca0ec8523cc43715e4289d601423afc916f",
+  "local_receipt_sha256": "1da25ad51fbbe7e5a52b3e7126b65369500ddd1196be896e9ad92ca81bc6b348",
+  "topology": "single",
+  "starts": [
+    {"id":"H01", "input_units_per_side":15, "X7_units":10, "load_fF":2500},
+    {"id":"H02", "input_units_per_side":16, "X7_units":10, "load_fF":2550},
+    {"id":"H03", "input_units_per_side":20, "X7_units":10, "load_fF":2000},
+    {"id":"H04", "input_units_per_side":17, "X7_units":6,  "load_fF":2500},
+    {"id":"H05", "input_units_per_side":16, "X7_units":7,  "load_fF":2550},
+    {"id":"H06", "input_units_per_side":19, "X7_units":7,  "load_fF":2000}
+  ],
+  "methods": ["maximin","coordinate","fixed_joint","fixed_input"],
+  "max_logical_calls_per_arm": 950,
+  "max_moves": 2,
+  "default_session_hours": 6,
+  "default_study_hours": 18,
+  "screen_prefix_points": 3,
+  "primary": "changed geometry with complete 45-point pass among all confirmed initial failures",
+  "allow_prior_measurement_reuse": false
+}

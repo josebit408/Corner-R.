@@ -1,0 +1,5 @@
+method,starts,initial_fail,initial_pass,initial_unverified,unresolved_repairs,recovered,denominator,recovery,distinct_repaired_geometries,distinct_repaired_geometry_loads,logical_calls,hot_calls,other_failure_calls,unchanged_calls,distinct_job_keys
+maximin,6,4,2,0,0,2,4,0.5,2,2,2116,1012,204,900,2102
+coordinate,6,4,2,0,0,2,4,0.5,2,2,2102,1012,190,900,2102
+fixed_joint,6,4,2,0,0,2,4,0.5,2,2,1840,912,28,900,1840
+fixed_input,6,4,2,0,0,2,4,0.5,2,2,1846,918,28,900,1846

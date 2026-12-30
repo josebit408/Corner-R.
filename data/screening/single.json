@@ -1,0 +1,5066 @@
+{
+  "seed": 2026122201,
+  "order_seed": 2026122301,
+  "candidates": [
+    {
+      "id": "confirm_single_001",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 69.033012,
+        "bias_leaf_w_um": 99.353469,
+        "mirror_out_w_um": 20.468773,
+        "cascode_w_um": 86.729144
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_002",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 87.276353,
+        "bias_leaf_w_um": 96.536828,
+        "mirror_out_w_um": 20.450525,
+        "cascode_w_um": 67.088266
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_003",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 98.732195,
+        "bias_leaf_w_um": 82.208153,
+        "mirror_out_w_um": 20.514888,
+        "cascode_w_um": 66.234748
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_004",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 83.437256,
+        "bias_leaf_w_um": 75.929286,
+        "mirror_out_w_um": 20.359236,
+        "cascode_w_um": 73.003649
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_005",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 84.955095,
+        "bias_leaf_w_um": 69.865906,
+        "mirror_out_w_um": 20.48416,
+        "cascode_w_um": 67.965725
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_006",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 60.539298,
+        "bias_leaf_w_um": 74.032494,
+        "mirror_out_w_um": 20.273891,
+        "cascode_w_um": 62.190374
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_007",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 93.414995,
+        "bias_leaf_w_um": 66.628592,
+        "mirror_out_w_um": 20.249366,
+        "cascode_w_um": 72.348958
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_008",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 69.842439,
+        "bias_leaf_w_um": 71.195553,
+        "mirror_out_w_um": 20.49872,
+        "cascode_w_um": 71.589057
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_009",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 64.617133,
+        "bias_leaf_w_um": 97.864851,
+        "mirror_out_w_um": 20.232512,
+        "cascode_w_um": 82.873144
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_010",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 79.90882,
+        "bias_leaf_w_um": 95.038029,
+        "mirror_out_w_um": 20.420111,
+        "cascode_w_um": 69.683446
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_011",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 85.628769,
+        "bias_leaf_w_um": 73.153174,
+        "mirror_out_w_um": 20.398624,
+        "cascode_w_um": 61.734991
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_012",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 82.511412,
+        "bias_leaf_w_um": 76.730504,
+        "mirror_out_w_um": 20.369218,
+        "cascode_w_um": 80.047319
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_013",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 91.813469,
+        "bias_leaf_w_um": 81.375051,
+        "mirror_out_w_um": 20.546185,
+        "cascode_w_um": 64.278299
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_014",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 81.240062,
+        "bias_leaf_w_um": 92.750298,
+        "mirror_out_w_um": 20.354678,
+        "cascode_w_um": 91.863111
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_015",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 60.838704,
+        "bias_leaf_w_um": 86.824858,
+        "mirror_out_w_um": 20.425658,
+        "cascode_w_um": 76.159767
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_016",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 98.997852,
+        "bias_leaf_w_um": 77.463208,
+        "mirror_out_w_um": 20.533062,
+        "cascode_w_um": 73.716038
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_017",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 95.834001,
+        "bias_leaf_w_um": 79.649845,
+        "mirror_out_w_um": 20.313756,
+        "cascode_w_um": 74.945304
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_018",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 80.458091,
+        "bias_leaf_w_um": 62.31399,
+        "mirror_out_w_um": 20.590418,
+        "cascode_w_um": 88.900097
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_019",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 74.396752,
+        "bias_leaf_w_um": 60.062082,
+        "mirror_out_w_um": 20.503709,
+        "cascode_w_um": 77.530669
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_020",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 96.737639,
+        "bias_leaf_w_um": 93.975915,
+        "mirror_out_w_um": 20.34495,
+        "cascode_w_um": 63.409015
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_021",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 67.67978,
+        "bias_leaf_w_um": 89.162718,
+        "mirror_out_w_um": 20.319356,
+        "cascode_w_um": 65.333945
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_022",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 96.97426,
+        "bias_leaf_w_um": 72.682544,
+        "mirror_out_w_um": 20.339449,
+        "cascode_w_um": 91.886099
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_023",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 88.787614,
+        "bias_leaf_w_um": 91.407531,
+        "mirror_out_w_um": 20.266371,
+        "cascode_w_um": 85.837739
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_024",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 97.904237,
+        "bias_leaf_w_um": 84.020159,
+        "mirror_out_w_um": 20.56377,
+        "cascode_w_um": 97.661527
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_025",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 76.746466,
+        "bias_leaf_w_um": 70.180122,
+        "mirror_out_w_um": 20.204524,
+        "cascode_w_um": 93.297793
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_026",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 65.348559,
+        "bias_leaf_w_um": 67.667382,
+        "mirror_out_w_um": 20.284559,
+        "cascode_w_um": 62.514744
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_027",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 94.632501,
+        "bias_leaf_w_um": 87.89637,
+        "mirror_out_w_um": 20.559331,
+        "cascode_w_um": 95.335093
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_028",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 95.484452,
+        "bias_leaf_w_um": 96.905218,
+        "mirror_out_w_um": 20.522503,
+        "cascode_w_um": 68.91673
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_029",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 68.149297,
+        "bias_leaf_w_um": 72.075366,
+        "mirror_out_w_um": 20.57199,
+        "cascode_w_um": 70.189203
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_030",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 71.282645,
+        "bias_leaf_w_um": 99.441031,
+        "mirror_out_w_um": 20.259322,
+        "cascode_w_um": 93.080584
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_031",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 88.544238,
+        "bias_leaf_w_um": 87.14725,
+        "mirror_out_w_um": 20.464465,
+        "cascode_w_um": 80.683619
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_032",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 93.762624,
+        "bias_leaf_w_um": 77.96213,
+        "mirror_out_w_um": 20.222875,
+        "cascode_w_um": 99.394615
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_033",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 78.978506,
+        "bias_leaf_w_um": 86.030977,
+        "mirror_out_w_um": 20.585431,
+        "cascode_w_um": 61.230001
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_034",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 70.875035,
+        "bias_leaf_w_um": 62.937107,
+        "mirror_out_w_um": 20.440008,
+        "cascode_w_um": 90.946794
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_035",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 77.311796,
+        "bias_leaf_w_um": 67.265456,
+        "mirror_out_w_um": 20.405482,
+        "cascode_w_um": 96.846085
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_036",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 91.922731,
+        "bias_leaf_w_um": 78.706083,
+        "mirror_out_w_um": 20.530418,
+        "cascode_w_um": 82.060738
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_037",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 93.10347,
+        "bias_leaf_w_um": 98.314837,
+        "mirror_out_w_um": 20.554475,
+        "cascode_w_um": 64.430946
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_038",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 65.782828,
+        "bias_leaf_w_um": 75.61442,
+        "mirror_out_w_um": 20.434748,
+        "cascode_w_um": 98.798934
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_039",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 90.018515,
+        "bias_leaf_w_um": 92.144123,
+        "mirror_out_w_um": 20.389395,
+        "cascode_w_um": 77.276659
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_040",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 83.917393,
+        "bias_leaf_w_um": 60.963833,
+        "mirror_out_w_um": 20.512466,
+        "cascode_w_um": 79.953377
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_041",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 87.823847,
+        "bias_leaf_w_um": 96.10175,
+        "mirror_out_w_um": 20.217244,
+        "cascode_w_um": 66.60045
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_042",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 63.939102,
+        "bias_leaf_w_um": 65.892977,
+        "mirror_out_w_um": 20.206842,
+        "cascode_w_um": 84.74906
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_043",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 62.513704,
+        "bias_leaf_w_um": 90.18314,
+        "mirror_out_w_um": 20.387443,
+        "cascode_w_um": 95.980155
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_044",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 67.295488,
+        "bias_leaf_w_um": 68.527693,
+        "mirror_out_w_um": 20.328573,
+        "cascode_w_um": 81.726815
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_045",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 70.378485,
+        "bias_leaf_w_um": 74.723185,
+        "mirror_out_w_um": 20.461528,
+        "cascode_w_um": 74.096687
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_046",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 81.300991,
+        "bias_leaf_w_um": 90.66528,
+        "mirror_out_w_um": 20.408013,
+        "cascode_w_um": 70.630541
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_047",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 82.240019,
+        "bias_leaf_w_um": 94.657406,
+        "mirror_out_w_um": 20.44418,
+        "cascode_w_um": 96.938801
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_048",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 74.37108,
+        "bias_leaf_w_um": 71.685885,
+        "mirror_out_w_um": 20.290148,
+        "cascode_w_um": 78.449252
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_049",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 85.247452,
+        "bias_leaf_w_um": 64.088053,
+        "mirror_out_w_um": 20.280009,
+        "cascode_w_um": 87.72422
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_050",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 63.229532,
+        "bias_leaf_w_um": 85.43702,
+        "mirror_out_w_um": 20.41329,
+        "cascode_w_um": 98.639218
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_051",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 91.052917,
+        "bias_leaf_w_um": 80.007273,
+        "mirror_out_w_um": 20.478441,
+        "cascode_w_um": 94.044346
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_052",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 89.638227,
+        "bias_leaf_w_um": 61.47194,
+        "mirror_out_w_um": 20.254413,
+        "cascode_w_um": 60.47625
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_053",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 73.179643,
+        "bias_leaf_w_um": 83.552921,
+        "mirror_out_w_um": 20.299368,
+        "cascode_w_um": 94.859831
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_054",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 77.527702,
+        "bias_leaf_w_um": 68.900328,
+        "mirror_out_w_um": 20.337361,
+        "cascode_w_um": 79.015303
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_055",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 78.21392,
+        "bias_leaf_w_um": 88.561558,
+        "mirror_out_w_um": 20.302894,
+        "cascode_w_um": 68.162461
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_056",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 62.006798,
+        "bias_leaf_w_um": 78.838793,
+        "mirror_out_w_um": 20.380984,
+        "cascode_w_um": 89.599601
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_057",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 61.251356,
+        "bias_leaf_w_um": 93.388483,
+        "mirror_out_w_um": 20.228117,
+        "cascode_w_um": 76.310417
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_058",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 99.793985,
+        "bias_leaf_w_um": 63.356191,
+        "mirror_out_w_um": 20.308371,
+        "cascode_w_um": 83.190017
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_059",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 71.950585,
+        "bias_leaf_w_um": 65.200889,
+        "mirror_out_w_um": 20.487542,
+        "cascode_w_um": 90.113223
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_060",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 66.82872,
+        "bias_leaf_w_um": 89.755034,
+        "mirror_out_w_um": 20.365401,
+        "cascode_w_um": 75.055208
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_061",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 75.100228,
+        "bias_leaf_w_um": 84.666328,
+        "mirror_out_w_um": 20.577759,
+        "cascode_w_um": 87.088243
+      },
+      "first": "fixed"
+    },
+    {
+      "id": "confirm_single_062",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 76.243411,
+        "bias_leaf_w_um": 64.738857,
+        "mirror_out_w_um": 20.594239,
+        "cascode_w_um": 84.080984
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_063",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 86.416201,
+        "bias_leaf_w_um": 81.181115,
+        "mirror_out_w_um": 20.243113,
+        "cascode_w_um": 88.502947
+      },
+      "first": "ctx"
+    },
+    {
+      "id": "confirm_single_064",
+      "parameters": {
+        "iref_ua": 13.0,
+        "cascode_bias_v": 0.94,
+        "input_w_um": 72.656858,
+        "bias_leaf_w_um": 82.836319,
+        "mirror_out_w_um": 20.542715,
+        "cascode_w_um": 85.104238
+      },
+      "first": "fixed"
+    }
+  ],
+  "training": [
+    {
+      "id": "geom_lhs_001",
+      "widths": {
+        "input_w_um": 94.277057,
+        "bias_leaf_w_um": 94.953366,
+        "mirror_out_w_um": 20.24195,
+        "cascode_w_um": 78.526391
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.96512568666414,
+              65.96533195065007
+            ],
+            [
+              65.8553972735326,
+              65.85547218663076
+            ]
+          ],
+          "seconds": 31.99396871400313
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.02397345300534,
+              65.02402364541463
+            ],
+            [
+              65.01372873525558,
+              65.01373773580647
+            ]
+          ],
+          "seconds": 32.22613649899722
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.93454562864706,
+              68.93457777986607
+            ],
+            [
+              68.5562988428254,
+              68.55631175076935
+            ]
+          ],
+          "seconds": 32.24583599200196
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.78664878336441,
+              63.78683905141584
+            ],
+            [
+              63.76891341932745,
+              63.76909499914265
+            ]
+          ],
+          "seconds": 33.25814224699934
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_002",
+      "widths": {
+        "input_w_um": 60.38166,
+        "bias_leaf_w_um": 85.630896,
+        "mirror_out_w_um": 20.465443,
+        "cascode_w_um": 71.092542
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.71479322984446,
+              69.71491861140291
+            ],
+            [
+              69.63073369861327,
+              69.63077206462224
+            ]
+          ],
+          "seconds": 33.1419309380035
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.31394763661956,
+              69.31402796467434
+            ],
+            [
+              69.35749688227219,
+              69.35770259688883
+            ]
+          ],
+          "seconds": 32.24572362699837
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.09677084722921,
+              72.0968356715026
+            ],
+            [
+              71.79430047130556,
+              71.79430372700497
+            ]
+          ],
+          "seconds": 32.00830047999989
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.04699425529581,
+              68.04706904988588
+            ],
+            [
+              68.03346856855971,
+              68.03354865620511
+            ]
+          ],
+          "seconds": 31.75757403999887
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_003",
+      "widths": {
+        "input_w_um": 91.430496,
+        "bias_leaf_w_um": 83.515097,
+        "mirror_out_w_um": 20.316033,
+        "cascode_w_um": 92.777091
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.10296690583982,
+              66.10311728750602
+            ],
+            [
+              65.96058299846253,
+              65.96059435353874
+            ]
+          ],
+          "seconds": 32.13415850600359
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.15677583492595,
+              65.15681111257679
+            ],
+            [
+              65.12901278301598,
+              65.12911722466843
+            ]
+          ],
+          "seconds": 32.921147819997714
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.53079930767628,
+              69.53087803035676
+            ],
+            [
+              69.08166340094533,
+              69.08167396967943
+            ]
+          ],
+          "seconds": 32.41407611199611
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.83933469984886,
+              63.83934087520244
+            ],
+            [
+              63.81495399644518,
+              63.814965005167835
+            ]
+          ],
+          "seconds": 32.26640660300109
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_004",
+      "widths": {
+        "input_w_um": 76.492645,
+        "bias_leaf_w_um": 72.373262,
+        "mirror_out_w_um": 20.246829,
+        "cascode_w_um": 70.016155
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.97662207173738,
+              67.97665483313335
+            ],
+            [
+              67.89057653040994,
+              67.89067858860605
+            ]
+          ],
+          "seconds": 32.49535684000148
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.33589558626625,
+              67.33601751882495
+            ],
+            [
+              67.36576521108186,
+              67.36597228648202
+            ]
+          ],
+          "seconds": 33.48231654200572
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.48321951612103,
+              70.48322320023344
+            ],
+            [
+              70.1702213247896,
+              70.17029833528944
+            ]
+          ],
+          "seconds": 32.31837016400459
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.10202904570725,
+              66.1021337592493
+            ],
+            [
+              66.08867138583875,
+              66.08877211764946
+            ]
+          ],
+          "seconds": 32.74516617900008
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_005",
+      "widths": {
+        "input_w_um": 81.678454,
+        "bias_leaf_w_um": 68.899452,
+        "mirror_out_w_um": 20.408471,
+        "cascode_w_um": 98.540645
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.03596186267244,
+              67.0361675394384
+            ],
+            [
+              66.88322504424094,
+              66.88328694686531
+            ]
+          ],
+          "seconds": 31.820962949001114
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.22499538944895,
+              66.22521831356944
+            ],
+            [
+              66.20468992881202,
+              66.20469779011857
+            ]
+          ],
+          "seconds": 32.19968075500219
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.54990452060078,
+              70.54995383246624
+            ],
+            [
+              70.0865503232168,
+              70.08659623927738
+            ]
+          ],
+          "seconds": 32.365498544997536
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.8505642107435,
+              64.85063572606752
+            ],
+            [
+              64.82400781550297,
+              64.82405921031635
+            ]
+          ],
+          "seconds": 32.07521807100056
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_006",
+      "widths": {
+        "input_w_um": 62.329268,
+        "bias_leaf_w_um": 63.083958,
+        "mirror_out_w_um": 20.280649,
+        "cascode_w_um": 90.688493
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.48817745714267,
+              69.48825495348157
+            ],
+            [
+              69.36486399605832,
+              69.36492160450555
+            ]
+          ],
+          "seconds": 32.287278571999195
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.01681076439628,
+              69.01700591517017
+            ],
+            [
+              69.03614632492972,
+              69.03620202370216
+            ]
+          ],
+          "seconds": 31.521158912993997
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.46674549270358,
+              72.46691695703448
+            ],
+            [
+              72.07004211235483,
+              72.07017103788573
+            ]
+          ],
+          "seconds": 32.01527695600089
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.6623760686622,
+              67.66246030667959
+            ],
+            [
+              67.64105555317917,
+              67.64112488973333
+            ]
+          ],
+          "seconds": 32.76927056400018
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_007",
+      "widths": {
+        "input_w_um": 65.274756,
+        "bias_leaf_w_um": 81.755523,
+        "mirror_out_w_um": 20.401619,
+        "cascode_w_um": 62.635779
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.23095255813384,
+              69.23098034271553
+            ],
+            [
+              69.16148654455965,
+              69.16153020166578
+            ]
+          ],
+          "seconds": 32.637445962998754
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.77955310879254,
+              68.77965997223477
+            ],
+            [
+              68.83023145646024,
+              68.83037688061145
+            ]
+          ],
+          "seconds": 31.63502958600293
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              71.4135002112343,
+              71.41360425417507
+            ],
+            [
+              71.15000666985367,
+              71.15001522362698
+            ]
+          ],
+          "seconds": 31.489233397001954
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.55111743494109,
+              67.55124854545086
+            ],
+            [
+              67.54081072683118,
+              67.54094206673243
+            ]
+          ],
+          "seconds": 31.66393716800667
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_008",
+      "widths": {
+        "input_w_um": 84.600992,
+        "bias_leaf_w_um": 80.327847,
+        "mirror_out_w_um": 20.533533,
+        "cascode_w_um": 60.119499
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.86100133792685,
+              66.86103573749098
+            ],
+            [
+              66.79055827001439,
+              66.79059429710523
+            ]
+          ],
+          "seconds": 31.761102492000646
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.13996458047617,
+              66.14007039398179
+            ],
+            [
+              66.17319955981232,
+              66.17329596417642
+            ]
+          ],
+          "seconds": 31.703098744997988
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.1780489141584,
+              69.17812334028028
+            ],
+            [
+              68.9085906735773,
+              68.90879925265979
+            ]
+          ],
+          "seconds": 31.426517897998565
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.92491512064873,
+              64.92512014755178
+            ],
+            [
+              64.9151469207804,
+              64.91535088018271
+            ]
+          ],
+          "seconds": 31.84038805799719
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_009",
+      "widths": {
+        "input_w_um": 61.312695,
+        "bias_leaf_w_um": 80.732507,
+        "mirror_out_w_um": 20.574834,
+        "cascode_w_um": 76.221141
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.44795345879525,
+              69.44804635017188
+            ],
+            [
+              69.35265421362831,
+              69.35266135128873
+            ]
+          ],
+          "seconds": 31.161537607000355
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.02691229767275,
+              69.02692021857553
+            ],
+            [
+              69.0635443982892,
+              69.06365060655291
+            ]
+          ],
+          "seconds": 31.401109195998288
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.01011589048889,
+              72.010192393164
+            ],
+            [
+              71.67933586415427,
+              71.67944568058458
+            ]
+          ],
+          "seconds": 31.768059771999106
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.72289525590699,
+              67.7230547062446
+            ],
+            [
+              67.70715738268039,
+              67.7073242101716
+            ]
+          ],
+          "seconds": 31.745952964003664
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_010",
+      "widths": {
+        "input_w_um": 63.898237,
+        "bias_leaf_w_um": 95.193962,
+        "mirror_out_w_um": 20.471514,
+        "cascode_w_um": 92.182779
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.10035399358374,
+              69.10048523379922
+            ],
+            [
+              68.97075774354327,
+              68.9708985214441
+            ]
+          ],
+          "seconds": 31.514602589999413
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.553964143444,
+              68.55414419975762
+            ],
+            [
+              68.55775554762157,
+              68.55791230250807
+            ]
+          ],
+          "seconds": 31.54014275100053
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.17527793489266,
+              72.17530318375765
+            ],
+            [
+              71.76658323229795,
+              71.76662248019316
+            ]
+          ],
+          "seconds": 31.31929931999548
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.2240845957395,
+              67.22421206775904
+            ],
+            [
+              67.20160548917086,
+              67.20174917142324
+            ]
+          ],
+          "seconds": 31.659320836002735
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_011",
+      "widths": {
+        "input_w_um": 96.043929,
+        "bias_leaf_w_um": 96.158775,
+        "mirror_out_w_um": 20.489395,
+        "cascode_w_um": 71.809761
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.5795596194344,
+              65.57974256731735
+            ],
+            [
+              65.48210117766881,
+              65.48227427432955
+            ]
+          ],
+          "seconds": 31.39677115399536
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.64837610619165,
+              64.64839575429099
+            ],
+            [
+              64.64741899489992,
+              64.64742586065366
+            ]
+          ],
+          "seconds": 31.52039306500228
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.37519911699317,
+              68.37541635811893
+            ],
+            [
+              68.02944384391871,
+              68.02959890754154
+            ]
+          ],
+          "seconds": 31.7025305710049
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.41275463207087,
+              63.41288657006447
+            ],
+            [
+              63.39767369367131,
+              63.39781073083063
+            ]
+          ],
+          "seconds": 31.42584218900447
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_012",
+      "widths": {
+        "input_w_um": 74.743436,
+        "bias_leaf_w_um": 98.792669,
+        "mirror_out_w_um": 20.222224,
+        "cascode_w_um": 68.881086
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.21221174471113,
+              68.21226951356483
+            ],
+            [
+              68.12920126745517,
+              68.12923138983312
+            ]
+          ],
+          "seconds": 31.389462214996456
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.56594442287262,
+              67.56614696319289
+            ],
+            [
+              67.59023038648344,
+              67.5902705355424
+            ]
+          ],
+          "seconds": 31.370430849001423
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.66052276656417,
+              70.6605722886129
+            ],
+            [
+              70.35558689572913,
+              70.35571519198729
+            ]
+          ],
+          "seconds": 31.493578534002154
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.37196891967919,
+              66.37217614543869
+            ],
+            [
+              66.35913181298011,
+              66.35934265292842
+            ]
+          ],
+          "seconds": 31.55925486200067
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_013",
+      "widths": {
+        "input_w_um": 85.993629,
+        "bias_leaf_w_um": 97.648795,
+        "mirror_out_w_um": 20.287848,
+        "cascode_w_um": 63.336569
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.92495095687077,
+              66.92513510990065
+            ],
+            [
+              66.84928231413234,
+              66.84938756172808
+            ]
+          ],
+          "seconds": 31.600703805001103
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.14565207427484,
+              66.14582379394624
+            ],
+            [
+              66.16634667150556,
+              66.16637126943003
+            ]
+          ],
+          "seconds": 31.409603395000886
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.32645673374124,
+              69.32657202435232
+            ],
+            [
+              69.04054621855332,
+              69.04054925105243
+            ]
+          ],
+          "seconds": 31.730256671999086
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.96522012781469,
+              64.96531191542249
+            ],
+            [
+              64.95431040617365,
+              64.95440254426862
+            ]
+          ],
+          "seconds": 31.727482969999983
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_014",
+      "widths": {
+        "input_w_um": 72.539722,
+        "bias_leaf_w_um": 92.07303,
+        "mirror_out_w_um": 20.399441,
+        "cascode_w_um": 94.478149
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.10926768190464,
+              68.10947468415914
+            ],
+            [
+              67.97087501114528,
+              67.97093509289896
+            ]
+          ],
+          "seconds": 31.264835018002486
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.41743120592034,
+              67.41742495468716
+            ],
+            [
+              67.40637982058983,
+              67.40654655460801
+            ]
+          ],
+          "seconds": 31.683406922002177
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.36543642181596,
+              71.36548662671
+            ],
+            [
+              70.93371673820033,
+              70.93383902636043
+            ]
+          ],
+          "seconds": 31.43779014499887
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.09208372364257,
+              66.0922284333682
+            ],
+            [
+              66.06810086205942,
+              66.06822799469774
+            ]
+          ],
+          "seconds": 31.377799117002724
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_015",
+      "widths": {
+        "input_w_um": 92.374689,
+        "bias_leaf_w_um": 74.244826,
+        "mirror_out_w_um": 20.448852,
+        "cascode_w_um": 79.079341
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.95611010777193,
+              65.95627120849946
+            ],
+            [
+              65.84414863560433,
+              65.8441865106666
+            ]
+          ],
+          "seconds": 31.32631662199492
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.06693774171777,
+              65.06709901125144
+            ],
+            [
+              65.06508603063163,
+              65.06527263508112
+            ]
+          ],
+          "seconds": 31.618176406998828
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.95195681446725,
+              68.95196689616245
+            ],
+            [
+              68.57042572320476,
+              68.57043253048361
+            ]
+          ],
+          "seconds": 31.50100016000215
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.78355795031608,
+              63.7837068842275
+            ],
+            [
+              63.76537527630387,
+              63.7655150629261
+            ]
+          ],
+          "seconds": 31.314825189998373
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_016",
+      "widths": {
+        "input_w_um": 77.497774,
+        "bias_leaf_w_um": 63.735883,
+        "mirror_out_w_um": 20.295287,
+        "cascode_w_um": 83.509601
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.71030644357484,
+              67.71048135328
+            ],
+            [
+              67.59550472049752,
+              67.59555367427075
+            ]
+          ],
+          "seconds": 31.574072347000765
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.02494383718158,
+              67.02506647669975
+            ],
+            [
+              67.0373011208055,
+              67.03730833712338
+            ]
+          ],
+          "seconds": 31.39584466999804
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.661990368374,
+              70.66211457791988
+            ],
+            [
+              70.27714332118109,
+              70.27727633753167
+            ]
+          ],
+          "seconds": 31.594751820000965
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.71829091923516,
+              65.7184740593089
+            ],
+            [
+              65.69908828110661,
+              65.69925698269071
+            ]
+          ],
+          "seconds": 31.55337371499627
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_017",
+      "widths": {
+        "input_w_um": 64.519181,
+        "bias_leaf_w_um": 84.857509,
+        "mirror_out_w_um": 20.308871,
+        "cascode_w_um": 74.355235
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.31176041352589,
+              69.3117987743915
+            ],
+            [
+              69.22074045811473,
+              69.22087617718631
+            ]
+          ],
+          "seconds": 31.682464046003588
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.82383877004045,
+              68.82386260111922
+            ],
+            [
+              68.85706936665504,
+              68.85711766029915
+            ]
+          ],
+          "seconds": 31.796834453001793
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.82078800572198,
+              71.82094210662795
+            ],
+            [
+              71.49842699898018,
+              71.49853776524279
+            ]
+          ],
+          "seconds": 31.52411619099803
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.57241146278449,
+              67.57252267496904
+            ],
+            [
+              67.55763649181205,
+              67.55774107393103
+            ]
+          ],
+          "seconds": 31.6790701539976
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_018",
+      "widths": {
+        "input_w_um": 94.578952,
+        "bias_leaf_w_um": 79.622985,
+        "mirror_out_w_um": 20.332451,
+        "cascode_w_um": 68.119713
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.91861266950833,
+              65.91872399451027
+            ],
+            [
+              65.83058402286656,
+              65.83078974943763
+            ]
+          ],
+          "seconds": 31.50281324900061
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.03049591612931,
+              65.030699150793
+            ],
+            [
+              65.04168894066814,
+              65.04179368278348
+            ]
+          ],
+          "seconds": 31.634926331000315
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.5610578567779,
+              68.56121599302783
+            ],
+            [
+              68.23961120523416,
+              68.23980457310687
+            ]
+          ],
+          "seconds": 31.473730664998584
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.808514596682286,
+              63.808539266275304
+            ],
+            [
+              63.79531584947543,
+              63.79534325425277
+            ]
+          ],
+          "seconds": 31.527505459001986
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_019",
+      "widths": {
+        "input_w_um": 83.572137,
+        "bias_leaf_w_um": 77.821139,
+        "mirror_out_w_um": 20.353104,
+        "cascode_w_um": 83.933205
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.9698171503543,
+              66.96999063076849
+            ],
+            [
+              66.85089984723726,
+              66.8510417544251
+            ]
+          ],
+          "seconds": 31.78285229199537
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.17331486585736,
+              66.17344936377651
+            ],
+            [
+              66.17130734890057,
+              66.17143413820904
+            ]
+          ],
+          "seconds": 31.968378228997608
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.0144462983933,
+              70.01452156618211
+            ],
+            [
+              69.61885186565674,
+              69.61894042471823
+            ]
+          ],
+          "seconds": 33.28634959299961
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.88569969224424,
+              64.88589064355182
+            ],
+            [
+              64.8658657588036,
+              64.86606856010347
+            ]
+          ],
+          "seconds": 33.84942445699926
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_020",
+      "widths": {
+        "input_w_um": 71.345964,
+        "bias_leaf_w_um": 76.673669,
+        "mirror_out_w_um": 20.564074,
+        "cascode_w_um": 97.174966
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.07610012188653,
+              68.0762619422841
+            ],
+            [
+              67.93017261351729,
+              67.93026655411735
+            ]
+          ],
+          "seconds": 33.69180141600009
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.41909115774448,
+              67.41924765005122
+            ],
+            [
+              67.41068205531076,
+              67.41084277985854
+            ]
+          ],
+          "seconds": 33.8170817080063
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.42996579056569,
+              71.43007949096416
+            ],
+            [
+              70.98673674951914,
+              70.98676760421846
+            ]
+          ],
+          "seconds": 33.244168142999115
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.03914176105846,
+              66.03929968805058
+            ],
+            [
+              66.01370996622553,
+              66.01384875767778
+            ]
+          ],
+          "seconds": 31.928465918001166
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_021",
+      "widths": {
+        "input_w_um": 80.401862,
+        "bias_leaf_w_um": 73.643615,
+        "mirror_out_w_um": 20.546056,
+        "cascode_w_um": 76.637093
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.18530372782959,
+              67.18545620062913
+            ],
+            [
+              67.08215663841067,
+              67.08220076435819
+            ]
+          ],
+          "seconds": 31.852622744994733
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.474524286019,
+              66.47473329008407
+            ],
+            [
+              66.49010199748155,
+              66.49014002694756
+            ]
+          ],
+          "seconds": 31.458184012997663
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.98240713826027,
+              69.98241381639937
+            ],
+            [
+              69.62615062417261,
+              69.62617579514703
+            ]
+          ],
+          "seconds": 31.635375717996794
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.187800038721,
+              65.18801243237218
+            ],
+            [
+              65.17110180728888,
+              65.17130612244577
+            ]
+          ],
+          "seconds": 31.41593489599836
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_022",
+      "widths": {
+        "input_w_um": 89.351924,
+        "bias_leaf_w_um": 85.376358,
+        "mirror_out_w_um": 20.555266,
+        "cascode_w_um": 97.815364
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.06259231820258,
+              66.06281145620852
+            ],
+            [
+              65.90604845557925,
+              65.90609191003021
+            ]
+          ],
+          "seconds": 31.908042271999875
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.1287750354162,
+              65.12890339301049
+            ],
+            [
+              65.09387791194364,
+              65.09406951641586
+            ]
+          ],
+          "seconds": 31.327854560004198
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.67223523981377,
+              69.6722942668625
+            ],
+            [
+              69.19938417142883,
+              69.19953926409362
+            ]
+          ],
+          "seconds": 31.676827757000865
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.763596040432105,
+              63.763628517356054
+            ],
+            [
+              63.736496188402356,
+              63.73650830118643
+            ]
+          ],
+          "seconds": 31.86921012899984
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_023",
+      "widths": {
+        "input_w_um": 88.732377,
+        "bias_leaf_w_um": 94.334881,
+        "mirror_out_w_um": 20.524486,
+        "cascode_w_um": 88.224642
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.21258273077996,
+              66.21261622654904
+            ],
+            [
+              66.07979353099542,
+              66.07991055555723
+            ]
+          ],
+          "seconds": 31.594535364998592
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.3161922286204,
+              65.3162564406174
+            ],
+            [
+              65.29605274556526,
+              65.29605280018659
+            ]
+          ],
+          "seconds": 31.826611756001512
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.48391085143615,
+              69.48409139824302
+            ],
+            [
+              69.05810587624582,
+              69.05831202354189
+            ]
+          ],
+          "seconds": 31.842843446000188
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.00903307488956,
+              64.00908220231403
+            ],
+            [
+              63.98660761826635,
+              63.9866713498065
+            ]
+          ],
+          "seconds": 31.64437886200176
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_024",
+      "widths": {
+        "input_w_um": 95.426661,
+        "bias_leaf_w_um": 88.834863,
+        "mirror_out_w_um": 20.512707,
+        "cascode_w_um": 94.222793
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.48236820337398,
+              65.48246396893568
+            ],
+            [
+              65.33222291506922,
+              65.33241972924544
+            ]
+          ],
+          "seconds": 32.22966096500022
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.47804046512383,
+              64.47808592483808
+            ],
+            [
+              64.44196369806853,
+              64.44201104996436
+            ]
+          ],
+          "seconds": 31.77863747200172
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.03646338120893,
+              69.03658139154417
+            ],
+            [
+              68.57282601672435,
+              68.57302481062753
+            ]
+          ],
+          "seconds": 31.70612878799875
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.135054808109615,
+              63.13524474832374
+            ],
+            [
+              63.109345244915986,
+              63.10951681201874
+            ]
+          ],
+          "seconds": 31.786325818000478
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_025",
+      "widths": {
+        "input_w_um": 67.664018,
+        "bias_leaf_w_um": 64.661457,
+        "mirror_out_w_um": 20.36889,
+        "cascode_w_um": 99.595013
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.68735722948881,
+              68.68752898575308
+            ],
+            [
+              68.5401972041921,
+              68.54027487819857
+            ]
+          ],
+          "seconds": 31.641830637996463
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.09418381846896,
+              68.0943162173281
+            ],
+            [
+              68.09156985657567,
+              68.09168182419005
+            ]
+          ],
+          "seconds": 31.51096587000211
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.03625867055445,
+              72.03643139226223
+            ],
+            [
+              71.59093670713638,
+              71.5910609570758
+            ]
+          ],
+          "seconds": 31.604263259996515
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.70107298126096,
+              66.70121024618837
+            ],
+            [
+              66.67525269633329,
+              66.67536996731327
+            ]
+          ],
+          "seconds": 31.77726618700035
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_026",
+      "widths": {
+        "input_w_um": 98.909702,
+        "bias_leaf_w_um": 66.466108,
+        "mirror_out_w_um": 20.416871,
+        "cascode_w_um": 66.252608
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.39489380640565,
+              65.39498207876655
+            ],
+            [
+              65.30934218780821,
+              65.30934471255387
+            ]
+          ],
+          "seconds": 31.871422647000145
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.48008965905986,
+              64.48009414291016
+            ],
+            [
+              64.49604588830917,
+              64.4961638982196
+            ]
+          ],
+          "seconds": 31.857207967994327
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.02923223699119,
+              68.02941838622884
+            ],
+            [
+              67.7139009503419,
+              67.71398475707569
+            ]
+          ],
+          "seconds": 31.91295382899989
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.235385103257684,
+              63.235558689794644
+            ],
+            [
+              63.22282291179263,
+              63.2229949443561
+            ]
+          ],
+          "seconds": 31.678427346003446
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_027",
+      "widths": {
+        "input_w_um": 70.546913,
+        "bias_leaf_w_um": 69.710702,
+        "mirror_out_w_um": 20.456704,
+        "cascode_w_um": 67.316966
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.49190794291867,
+              68.49205321650781
+            ],
+            [
+              68.41183888287621,
+              68.41189813264066
+            ]
+          ],
+          "seconds": 31.80270474700228
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              67.96465170503198,
+              67.96467117775381
+            ],
+            [
+              68.00735919913308,
+              68.00737484107232
+            ]
+          ],
+          "seconds": 31.849310919995332
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.87760232101319,
+              70.87773438386822
+            ],
+            [
+              70.58300485026176,
+              70.58318029361563
+            ]
+          ],
+          "seconds": 31.91370815099799
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.70391603656394,
+              66.70400452884435
+            ],
+            [
+              66.69160031032186,
+              66.6916917876888
+            ]
+          ],
+          "seconds": 31.76191559900326
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_028",
+      "widths": {
+        "input_w_um": 79.155469,
+        "bias_leaf_w_um": 86.462519,
+        "mirror_out_w_um": 20.281855,
+        "cascode_w_um": 87.112884
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.51043544068544,
+              67.51060769461922
+            ],
+            [
+              67.38698156465738,
+              67.38701875180669
+            ]
+          ],
+          "seconds": 32.03089997399729
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.75058688267269,
+              66.75072225245871
+            ],
+            [
+              66.7452538377734,
+              66.74534919319757
+            ]
+          ],
+          "seconds": 31.741772631005006
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.595475475639,
+              70.59549572378467
+            ],
+            [
+              70.19041218106999,
+              70.19046500405439
+            ]
+          ],
+          "seconds": 31.725098105001962
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.46826613930959,
+              65.46840976612941
+            ],
+            [
+              65.44737132422698,
+              65.44750146846354
+            ]
+          ],
+          "seconds": 31.646787311998196
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_029",
+      "widths": {
+        "input_w_um": 90.403582,
+        "bias_leaf_w_um": 60.115965,
+        "mirror_out_w_um": 20.450093,
+        "cascode_w_um": 75.523729
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.18971335050597,
+              66.18987773305348
+            ],
+            [
+              66.08640403858345,
+              66.08645414510502
+            ]
+          ],
+          "seconds": 31.664731068998663
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.36546497106377,
+              65.36547164090787
+            ],
+            [
+              65.37843181939564,
+              65.37864535669736
+            ]
+          ],
+          "seconds": 31.708435141998052
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.04758022472532,
+              69.04770097772685
+            ],
+            [
+              68.68769287127654,
+              68.68777312261386
+            ]
+          ],
+          "seconds": 31.892281134998484
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.07092262292291,
+              64.07110962094377
+            ],
+            [
+              64.05445467031117,
+              64.05463471431608
+            ]
+          ],
+          "seconds": 31.77707326000018
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_030",
+      "widths": {
+        "input_w_um": 97.536482,
+        "bias_leaf_w_um": 65.83496,
+        "mirror_out_w_um": 20.228711,
+        "cascode_w_um": 89.802933
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.56881940863298,
+              65.56893672070555
+            ],
+            [
+              65.43174210793833,
+              65.43193997197791
+            ]
+          ],
+          "seconds": 31.89065293400199
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.57683056824439,
+              64.57706437261749
+            ],
+            [
+              64.55564709338792,
+              64.55579354706381
+            ]
+          ],
+          "seconds": 31.649689800993656
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.95568581247508,
+              68.95579311096898
+            ],
+            [
+              68.51473698794432,
+              68.51479374819937
+            ]
+          ],
+          "seconds": 31.945682272998965
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.25315264026149,
+              63.25335993326175
+            ],
+            [
+              63.23000253326657,
+              63.23019446224684
+            ]
+          ],
+          "seconds": 31.63634729000114
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_031",
+      "widths": {
+        "input_w_um": 76.080002,
+        "bias_leaf_w_um": 70.984271,
+        "mirror_out_w_um": 20.327655,
+        "cascode_w_um": 90.212434
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.79543212788198,
+              67.79547809882922
+            ],
+            [
+              67.66568177046342,
+              67.66587217511925
+            ]
+          ],
+          "seconds": 31.762359405995085
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.09277829130677,
+              67.09295722001468
+            ],
+            [
+              67.09224778678079,
+              67.09236942322055
+            ]
+          ],
+          "seconds": 31.87210352800321
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.95031757348691,
+              70.95039348639673
+            ],
+            [
+              70.53416988221244,
+              70.53429404873211
+            ]
+          ],
+          "seconds": 31.728224629001488
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.76757657455438,
+              65.76767422498686
+            ],
+            [
+              65.74539277162849,
+              65.7455055528901
+            ]
+          ],
+          "seconds": 31.851951062999433
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_032",
+      "widths": {
+        "input_w_um": 85.470452,
+        "bias_leaf_w_um": 96.322038,
+        "mirror_out_w_um": 20.594969,
+        "cascode_w_um": 95.459257
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.45546545170012,
+              66.45559701622247
+            ],
+            [
+              66.30601300618564,
+              66.30615706807356
+            ]
+          ],
+          "seconds": 31.635658697996405
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.57510593510966,
+              65.57526378964295
+            ],
+            [
+              65.54559672177088,
+              65.54567708847537
+            ]
+          ],
+          "seconds": 32.02855921200171
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.94196136771546,
+              69.94199171844798
+            ],
+            [
+              69.48481673565206,
+              69.48492851921749
+            ]
+          ],
+          "seconds": 31.85662239299927
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.22876900673212,
+              64.22893874063944
+            ],
+            [
+              64.20299902711429,
+              64.20314976999936
+            ]
+          ],
+          "seconds": 31.62351143900014
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_033",
+      "widths": {
+        "input_w_um": 66.253491,
+        "bias_leaf_w_um": 62.451199,
+        "mirror_out_w_um": 20.204216,
+        "cascode_w_um": 83.124615
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.12835559533733,
+              69.12843500428963
+            ],
+            [
+              69.01996392327513,
+              69.02000241993458
+            ]
+          ],
+          "seconds": 32.12141714200334
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.61740419855322,
+              68.61745243102376
+            ],
+            [
+              68.64409267431286,
+              68.64414673825004
+            ]
+          ],
+          "seconds": 31.77276512199751
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.91452515460152,
+              71.91465522175893
+            ],
+            [
+              71.5480293285212,
+              71.54816396684534
+            ]
+          ],
+          "seconds": 31.534263083998667
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.30777321796062,
+              67.30791086575111
+            ],
+            [
+              67.28950114371573,
+              67.28963231901324
+            ]
+          ],
+          "seconds": 31.642651391997788
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_034",
+      "widths": {
+        "input_w_um": 79.913006,
+        "bias_leaf_w_um": 90.576195,
+        "mirror_out_w_um": 20.432946,
+        "cascode_w_um": 86.235705
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.28406313319535,
+              67.28408660909312
+            ],
+            [
+              67.16051945680022,
+              67.16063189043219
+            ]
+          ],
+          "seconds": 31.96063120799954
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.51781057216078,
+              66.51791139813847
+            ],
+            [
+              66.51188120534943,
+              66.51196307222921
+            ]
+          ],
+          "seconds": 31.78783944299721
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.3711195386042,
+              70.3713138099714
+            ],
+            [
+              69.96758757792955,
+              69.96777951315771
+            ]
+          ],
+          "seconds": 31.766777566997916
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.2266677096272,
+              65.22666872671535
+            ],
+            [
+              65.20583765512151,
+              65.20585183047089
+            ]
+          ],
+          "seconds": 31.832907446001627
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_035",
+      "widths": {
+        "input_w_um": 78.532611,
+        "bias_leaf_w_um": 96.98721,
+        "mirror_out_w_um": 20.483216,
+        "cascode_w_um": 71.888667
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.49533436422243,
+              67.4955171045636
+            ],
+            [
+              67.4032486365868,
+              67.4033335894837
+            ]
+          ],
+          "seconds": 31.989712402002624
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.79748745796581,
+              66.79761011443397
+            ],
+            [
+              66.81410148193541,
+              66.81420658824048
+            ]
+          ],
+          "seconds": 31.970066319998296
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.11057491333196,
+              70.11072361236623
+            ],
+            [
+              69.78235618967113,
+              69.78244620172573
+            ]
+          ],
+          "seconds": 31.79685568000059
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.56391889228115,
+              65.5640474871521
+            ],
+            [
+              65.54940693313144,
+              65.54954091529967
+            ]
+          ],
+          "seconds": 31.57428317400263
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_036",
+      "widths": {
+        "input_w_um": 90.706446,
+        "bias_leaf_w_um": 79.139891,
+        "mirror_out_w_um": 20.480157,
+        "cascode_w_um": 73.6308
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.14101243441256,
+              66.14109987511577
+            ],
+            [
+              66.04141457107278,
+              66.04143685146576
+            ]
+          ],
+          "seconds": 31.71091603300738
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.288907131284,
+              65.2890205814314
+            ],
+            [
+              65.29555678605304,
+              65.29577880391872
+            ]
+          ],
+          "seconds": 31.849036837000313
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.94188406924303,
+              68.94203694956695
+            ],
+            [
+              68.59144086999736,
+              68.591645579256
+            ]
+          ],
+          "seconds": 32.05150363399662
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.03139110224987,
+              64.03152667475082
+            ],
+            [
+              64.0157052198939,
+              64.01583471551893
+            ]
+          ],
+          "seconds": 31.757588917997055
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_037",
+      "widths": {
+        "input_w_um": 60.6438,
+        "bias_leaf_w_um": 99.699543,
+        "mirror_out_w_um": 20.344853,
+        "cascode_w_um": 95.926576
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.6057215723111,
+              69.60584067357415
+            ],
+            [
+              69.47101345667754,
+              69.47114380212477
+            ]
+          ],
+          "seconds": 31.67812303300525
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.08888487916818,
+              69.08891259827138
+            ],
+            [
+              69.08979270626952,
+              69.0897951534547
+            ]
+          ],
+          "seconds": 31.870276767003816
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              72.72929161575458,
+              72.72945666453316
+            ],
+            [
+              72.31134264748432,
+              72.31143416575803
+            ]
+          ],
+          "seconds": 31.736670571001014
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.75982534378689,
+              67.75996796714594
+            ],
+            [
+              67.73620829296726,
+              67.73636895516175
+            ]
+          ],
+          "seconds": 31.733800539001095
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_038",
+      "widths": {
+        "input_w_um": 67.011881,
+        "bias_leaf_w_um": 71.392364,
+        "mirror_out_w_um": 20.421413,
+        "cascode_w_um": 87.666507
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.79465242649967,
+              68.79465626245782
+            ],
+            [
+              68.67387632393469,
+              68.67400995887819
+            ]
+          ],
+          "seconds": 32.56325011699664
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.24591964296783,
+              68.24592791074299
+            ],
+            [
+              68.26075875368521,
+              68.26078143938642
+            ]
+          ],
+          "seconds": 31.86749507499553
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.76397417922949,
+              71.76402326853362
+            ],
+            [
+              71.37187773011455,
+              71.3719578996129
+            ]
+          ],
+          "seconds": 31.775961067996832
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.91134093706656,
+              66.9113507316226
+            ],
+            [
+              66.89073907033779,
+              66.89074292558828
+            ]
+          ],
+          "seconds": 31.83729624099942
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_039",
+      "widths": {
+        "input_w_um": 62.771291,
+        "bias_leaf_w_um": 89.629539,
+        "mirror_out_w_um": 20.531045,
+        "cascode_w_um": 64.668284
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.4022889457095,
+              69.40246375306074
+            ],
+            [
+              69.3290816122306,
+              69.32918253931221
+            ]
+          ],
+          "seconds": 31.793690439004422
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.98131788768097,
+              68.9814010081558
+            ],
+            [
+              69.0303501558496,
+              69.03038272130884
+            ]
+          ],
+          "seconds": 31.876024825996865
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.63118916269457,
+              71.63131584028979
+            ],
+            [
+              71.35794433115882,
+              71.35809841578785
+            ]
+          ],
+          "seconds": 31.743093887002033
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.73728395587594,
+              67.73730073029485
+            ],
+            [
+              67.72612665974981,
+              67.72614127965899
+            ]
+          ],
+          "seconds": 31.94328721599959
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_040",
+      "widths": {
+        "input_w_um": 83.792939,
+        "bias_leaf_w_um": 91.123004,
+        "mirror_out_w_um": 20.322301,
+        "cascode_w_um": 86.361956
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.95957747720492,
+              66.95968372836663
+            ],
+            [
+              66.83524056352843,
+              66.83543857399823
+            ]
+          ],
+          "seconds": 31.666989850997197
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.13385249636691,
+              66.13390012245047
+            ],
+            [
+              66.12271641328816,
+              66.12289722045072
+            ]
+          ],
+          "seconds": 31.873172974002955
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.08162118716021,
+              70.08168814065667
+            ],
+            [
+              69.67379944344377,
+              69.67383896586865
+            ]
+          ],
+          "seconds": 31.833740273999865
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.85542265807332,
+              64.8555718563594
+            ],
+            [
+              64.83450716085785,
+              64.83466982381582
+            ]
+          ],
+          "seconds": 31.782968374998745
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_041",
+      "widths": {
+        "input_w_um": 89.449114,
+        "bias_leaf_w_um": 98.685005,
+        "mirror_out_w_um": 20.216638,
+        "cascode_w_um": 63.944898
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.61531904788758,
+              66.61541427504788
+            ],
+            [
+              66.53807172108762,
+              66.53807584686255
+            ]
+          ],
+          "seconds": 31.731324334999954
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.78491834412401,
+              65.78496324019669
+            ],
+            [
+              65.80053709918967,
+              65.80068888738197
+            ]
+          ],
+          "seconds": 31.620202834001248
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.06104250823141,
+              69.06125340384081
+            ],
+            [
+              68.76934901307358,
+              68.76945620788963
+            ]
+          ],
+          "seconds": 31.837326390999806
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.61001936348282,
+              64.61023718754
+            ],
+            [
+              64.5988530200713,
+              64.5990713516336
+            ]
+          ],
+          "seconds": 31.825234752999677
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_042",
+      "widths": {
+        "input_w_um": 93.476263,
+        "bias_leaf_w_um": 77.479553,
+        "mirror_out_w_um": 20.556495,
+        "cascode_w_um": 99.231334
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.61803266154196,
+              65.61811436159017
+            ],
+            [
+              65.45572959859378,
+              65.45583065231087
+            ]
+          ],
+          "seconds": 31.837505101000716
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.63204946306126,
+              64.63214433083101
+            ],
+            [
+              64.5930088915816,
+              64.59305842791409
+            ]
+          ],
+          "seconds": 32.12681701699694
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.32820496164588,
+              69.3283708691044
+            ],
+            [
+              68.84337503091601,
+              68.84353959079658
+            ]
+          ],
+          "seconds": 31.881869904002087
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.248068667365644,
+              63.24821118221425
+            ],
+            [
+              63.21990086621882,
+              63.2200647500549
+            ]
+          ],
+          "seconds": 32.00573154299855
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_043",
+      "widths": {
+        "input_w_um": 68.215846,
+        "bias_leaf_w_um": 63.831242,
+        "mirror_out_w_um": 20.339785,
+        "cascode_w_um": 65.589001
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.90252408444083,
+              68.90260989679595
+            ],
+            [
+              68.82711731841667,
+              68.82727508394815
+            ]
+          ],
+          "seconds": 31.794528456997796
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.42432528943193,
+              68.424409626442
+            ],
+            [
+              68.47463555305805,
+              68.47478364857629
+            ]
+          ],
+          "seconds": 31.861939481001173
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              71.19754657625785,
+              71.19767149154647
+            ],
+            [
+              70.91628861995935,
+              70.91631493975612
+            ]
+          ],
+          "seconds": 31.815795631999208
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.16613062048283,
+              67.166251686384
+            ],
+            [
+              67.1546967290726,
+              67.15481584319002
+            ]
+          ],
+          "seconds": 31.907538084000407
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_044",
+      "widths": {
+        "input_w_um": 77.510289,
+        "bias_leaf_w_um": 67.055073,
+        "mirror_out_w_um": 20.38894,
+        "cascode_w_um": 85.347735
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.60481931782925,
+              67.60497846856353
+            ],
+            [
+              67.48507895896108,
+              67.485106915106
+            ]
+          ],
+          "seconds": 32.023839109995606
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.90933756395809,
+              66.90936631990124
+            ],
+            [
+              66.91685276381122,
+              66.91695606438846
+            ]
+          ],
+          "seconds": 31.93527934300073
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.62927837337239,
+              70.62934650521436
+            ],
+            [
+              70.23405457286239,
+              70.23414239790507
+            ]
+          ],
+          "seconds": 31.84808714599785
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.59102565146516,
+              65.59117268607602
+            ],
+            [
+              65.57085999633078,
+              65.57099460175122
+            ]
+          ],
+          "seconds": 32.126733688997774
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_045",
+      "widths": {
+        "input_w_um": 97.075298,
+        "bias_leaf_w_um": 88.621258,
+        "mirror_out_w_um": 20.236379,
+        "cascode_w_um": 91.331258
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.5999395579641,
+              65.6000070088175
+            ],
+            [
+              65.45913453540811,
+              65.45937036594299
+            ]
+          ],
+          "seconds": 32.116125319000275
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.57858349292688,
+              64.57864325073521
+            ],
+            [
+              64.54596725367203,
+              64.54602485244716
+            ]
+          ],
+          "seconds": 32.41037172600409
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.03328042400923,
+              69.03348864126748
+            ],
+            [
+              68.58484692218694,
+              68.58499406401259
+            ]
+          ],
+          "seconds": 32.00612442700003
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.27743906842504,
+              63.2776630140542
+            ],
+            [
+              63.25354026627157,
+              63.25377475855991
+            ]
+          ],
+          "seconds": 31.732528546006506
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_046",
+      "widths": {
+        "input_w_um": 63.24111,
+        "bias_leaf_w_um": 82.035061,
+        "mirror_out_w_um": 20.425113,
+        "cascode_w_um": 79.466299
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.31942098631689,
+              69.319514527891
+            ],
+            [
+              69.21792842706326,
+              69.21794329320882
+            ]
+          ],
+          "seconds": 32.17365196299943
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.84457738666414,
+              68.84473419665703
+            ],
+            [
+              68.87312945903797,
+              68.87323078821191
+            ]
+          ],
+          "seconds": 32.35847004899915
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.98420016051416,
+              71.98436424374098
+            ],
+            [
+              71.63666709182071,
+              71.63684823594073
+            ]
+          ],
+          "seconds": 31.980426437999995
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.55378530577492,
+              67.55398469853584
+            ],
+            [
+              67.53683354578406,
+              67.53702610408101
+            ]
+          ],
+          "seconds": 32.05084958399675
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_047",
+      "widths": {
+        "input_w_um": 71.057879,
+        "bias_leaf_w_um": 93.431873,
+        "mirror_out_w_um": 20.358825,
+        "cascode_w_um": 93.619176
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.32805076811552,
+              68.32816424842176
+            ],
+            [
+              68.19268929161927,
+              68.19284744164179
+            ]
+          ],
+          "seconds": 31.931703813999775
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.6587641341705,
+              67.65893916736313
+            ],
+            [
+              67.65097883003685,
+              67.65101351038996
+            ]
+          ],
+          "seconds": 31.748198164001224
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.53012150429085,
+              71.53014023667951
+            ],
+            [
+              71.1050222654462,
+              71.10507032965832
+            ]
+          ],
+          "seconds": 32.06643871600318
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.34306743833727,
+              66.34323198268478
+            ],
+            [
+              66.31963803941164,
+              66.31981966963308
+            ]
+          ],
+          "seconds": 31.756209179002326
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_048",
+      "widths": {
+        "input_w_um": 73.729883,
+        "bias_leaf_w_um": 87.014568,
+        "mirror_out_w_um": 20.384455,
+        "cascode_w_um": 69.785926
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.16431645206785,
+              68.16435896853417
+            ],
+            [
+              68.07869846568985,
+              68.0787476758725
+            ]
+          ],
+          "seconds": 32.05578948200127
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.55002334371888,
+              67.55011580428045
+            ],
+            [
+              67.57814031612175,
+              67.57835312620611
+            ]
+          ],
+          "seconds": 31.704040844997508
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.64986922630379,
+              70.64995324816256
+            ],
+            [
+              70.33930566139618,
+              70.33946232166143
+            ]
+          ],
+          "seconds": 31.927503521998005
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.32050107576866,
+              66.32069499225236
+            ],
+            [
+              66.30715325418167,
+              66.30734301319491
+            ]
+          ],
+          "seconds": 32.02517853200334
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_049",
+      "widths": {
+        "input_w_um": 66.088263,
+        "bias_leaf_w_um": 72.89767,
+        "mirror_out_w_um": 20.538307,
+        "cascode_w_um": 66.170223
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.96586784096468,
+              68.965905681584
+            ],
+            [
+              68.88867740391474,
+              68.88879268218962
+            ]
+          ],
+          "seconds": 31.770880978005152
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.51114248408273,
+              68.51121441156458
+            ],
+            [
+              68.55968046518922,
+              68.55982528765215
+            ]
+          ],
+          "seconds": 32.34937256500052
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.27785109383059,
+              71.27789561762937
+            ],
+            [
+              70.99317576288855,
+              70.99322383034449
+            ]
+          ],
+          "seconds": 31.934424318998936
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.24262109611355,
+              67.24279026842876
+            ],
+            [
+              67.2307993154935,
+              67.23096585879959
+            ]
+          ],
+          "seconds": 32.083314066996536
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_050",
+      "widths": {
+        "input_w_um": 69.527583,
+        "bias_leaf_w_um": 91.717482,
+        "mirror_out_w_um": 20.265818,
+        "cascode_w_um": 84.97603
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.65835952336823,
+              68.65850423500056
+            ],
+            [
+              68.54383746471787,
+              68.54398256675526
+            ]
+          ],
+          "seconds": 31.7777221849974
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.04279869662068,
+              68.04292793248476
+            ],
+            [
+              68.05111122778652,
+              68.05130697700471
+            ]
+          ],
+          "seconds": 31.872116312999424
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.55145402721926,
+              71.55152782058865
+            ],
+            [
+              71.1702218929239,
+              71.17027998670653
+            ]
+          ],
+          "seconds": 31.862961630002246
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.77217175707113,
+              66.77228189316118
+            ],
+            [
+              66.75278495513093,
+              66.7529073035195
+            ]
+          ],
+          "seconds": 31.86440294100248
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_051",
+      "widths": {
+        "input_w_um": 87.754744,
+        "bias_leaf_w_um": 83.888952,
+        "mirror_out_w_um": 20.300754,
+        "cascode_w_um": 72.623046
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.64525443501344,
+              66.64540242178755
+            ],
+            [
+              66.54996491507157,
+              66.55016257299097
+            ]
+          ],
+          "seconds": 31.789493270000094
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.82411334772452,
+              65.82415359243296
+            ],
+            [
+              65.83314954227075,
+              65.83325500965407
+            ]
+          ],
+          "seconds": 31.89845391099516
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.3599168371447,
+              69.36001339500434
+            ],
+            [
+              69.02029922970128,
+              69.02033863857748
+            ]
+          ],
+          "seconds": 31.66688941299799
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.59536006180777,
+              64.59542712565673
+            ],
+            [
+              64.58043464399756,
+              64.58051687005234
+            ]
+          ],
+          "seconds": 31.688095091001742
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_052",
+      "widths": {
+        "input_w_um": 87.002216,
+        "bias_leaf_w_um": 74.432239,
+        "mirror_out_w_um": 20.494193,
+        "cascode_w_um": 77.060896
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.5024131198983,
+              66.50254069420407
+            ],
+            [
+              66.3962816967179,
+              66.3964834901054
+            ]
+          ],
+          "seconds": 31.8675809209999
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.69438859715902,
+              65.69447220941208
+            ],
+            [
+              65.70130510911926,
+              65.7015021403255
+            ]
+          ],
+          "seconds": 31.99606149600004
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.37889258543035,
+              69.37900012936984
+            ],
+            [
+              69.01356701684809,
+              69.01370456652504
+            ]
+          ],
+          "seconds": 32.010427365003125
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.41522303369375,
+              64.41532205386547
+            ],
+            [
+              64.39811517906679,
+              64.39822223223251
+            ]
+          ],
+          "seconds": 31.9878629609957
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_053",
+      "widths": {
+        "input_w_um": 69.283681,
+        "bias_leaf_w_um": 70.210079,
+        "mirror_out_w_um": 20.440463,
+        "cascode_w_um": 80.201647
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.55527844684633,
+              68.55536467235837
+            ],
+            [
+              68.44961903407186,
+              68.44964834729983
+            ]
+          ],
+          "seconds": 31.664905596997414
+        },
+        "T": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.00069445138942,
+              68.00070388843007
+            ],
+            [
+              68.02508275887315,
+              68.02509962589912
+            ]
+          ],
+          "seconds": 31.64766591299849
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              71.32171398718246,
+              71.3218587569409
+            ],
+            [
+              70.96227554469684,
+              70.96243256338043
+            ]
+          ],
+          "seconds": 32.103313046998665
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.69467365024671,
+              66.6948316911772
+            ],
+            [
+              66.67710623973218,
+              66.67725463663044
+            ]
+          ],
+          "seconds": 31.936382659005176
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_054",
+      "widths": {
+        "input_w_um": 80.974257,
+        "bias_leaf_w_um": 68.037415,
+        "mirror_out_w_um": 20.508836,
+        "cascode_w_um": 96.597046
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.0278964496571,
+              67.02806112269181
+            ],
+            [
+              66.8791602445781,
+              66.87916086145661
+            ]
+          ],
+          "seconds": 32.19629504500335
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.23999417238126,
+              66.2402190242063
+            ],
+            [
+              66.22434262258285,
+              66.2243436417593
+            ]
+          ],
+          "seconds": 31.75427943699833
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.48380395378189,
+              70.48388053509065
+            ],
+            [
+              70.02906328010046,
+              70.02922456331297
+            ]
+          ],
+          "seconds": 32.146671071004675
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.86116496629029,
+              64.86119002870748
+            ],
+            [
+              64.83539554477109,
+              64.83540149533894
+            ]
+          ],
+          "seconds": 32.18893963199662
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_055",
+      "widths": {
+        "input_w_um": 86.296496,
+        "bias_leaf_w_um": 78.206752,
+        "mirror_out_w_um": 20.211342,
+        "cascode_w_um": 68.264643
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.92744386228624,
+              66.92756449382566
+            ],
+            [
+              66.8422704384223,
+              66.8424820491465
+            ]
+          ],
+          "seconds": 32.16864854899541
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.14516631265629,
+              66.14530198784433
+            ],
+            [
+              66.1644172271944,
+              66.16454650850639
+            ]
+          ],
+          "seconds": 32.09986473099707
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              69.47744890516506,
+              69.47765077605852
+            ],
+            [
+              69.16453513996181,
+              69.16467377052531
+            ]
+          ],
+          "seconds": 32.14917482000237
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.93452853577033,
+              64.93453268098122
+            ],
+            [
+              64.9216330835167,
+              64.92164005680499
+            ]
+          ],
+          "seconds": 31.88744051499816
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_056",
+      "widths": {
+        "input_w_um": 74.042819,
+        "bias_leaf_w_um": 82.501805,
+        "mirror_out_w_um": 20.252111,
+        "cascode_w_um": 61.378692
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.33087099287462,
+              68.3309404406448
+            ],
+            [
+              68.2621394797461,
+              68.2622783153132
+            ]
+          ],
+          "seconds": 31.903192297992064
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.74033922845685,
+              67.74046811842587
+            ],
+            [
+              67.78143968030803,
+              67.7816461063064
+            ]
+          ],
+          "seconds": 31.875887301004695
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.55144255671473,
+              70.55152416400193
+            ],
+            [
+              70.28759292525497,
+              70.28778986612502
+            ]
+          ],
+          "seconds": 32.095746109000174
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.54675529766143,
+              66.54691082217931
+            ],
+            [
+              66.53690549374375,
+              66.53706137602708
+            ]
+          ],
+          "seconds": 31.839788997996948
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_057",
+      "widths": {
+        "input_w_um": 93.040809,
+        "bias_leaf_w_um": 93.046184,
+        "mirror_out_w_um": 20.368281,
+        "cascode_w_um": 61.182694
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.10118206308583,
+              66.10140491030009
+            ],
+            [
+              66.02757751779669,
+              66.027733416694
+            ]
+          ],
+          "seconds": 31.90193375900708
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.24475577272253,
+              65.24486114977176
+            ],
+            [
+              65.26329953352747,
+              65.26349051377734
+            ]
+          ],
+          "seconds": 31.727111632000742
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.51191412165984,
+              68.51211796771125
+            ],
+            [
+              68.23133217985257,
+              68.2314032320718
+            ]
+          ],
+          "seconds": 31.90988897599891
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.05780988881685,
+              64.0578710901047
+            ],
+            [
+              64.04759890855813,
+              64.04765910983477
+            ]
+          ],
+          "seconds": 31.84012294299464
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_058",
+      "widths": {
+        "input_w_um": 75.600529,
+        "bias_leaf_w_um": 65.470236,
+        "mirror_out_w_um": 20.502447,
+        "cascode_w_um": 80.791169
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.74573546760838,
+              67.74583468362658
+            ],
+            [
+              67.63577526265519,
+              67.63579427617016
+            ]
+          ],
+          "seconds": 31.719122059002984
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.10340785714448,
+              67.10351384165584
+            ],
+            [
+              67.12175056652727,
+              67.12177088679196
+            ]
+          ],
+          "seconds": 31.876674590999755
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.61618962158755,
+              70.61632537592361
+            ],
+            [
+              70.2449110328562,
+              70.24505565337262
+            ]
+          ],
+          "seconds": 31.836069215998577
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.78595778208512,
+              65.78609431939469
+            ],
+            [
+              65.76773707469656,
+              65.76786362808438
+            ]
+          ],
+          "seconds": 31.7960910269976
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_059",
+      "widths": {
+        "input_w_um": 72.1378,
+        "bias_leaf_w_um": 68.475221,
+        "mirror_out_w_um": 20.576857,
+        "cascode_w_um": 62.15195
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.22969623216821,
+              68.22982277093952
+            ],
+            [
+              68.15826478472046,
+              68.15846048344383
+            ]
+          ],
+          "seconds": 31.891872721000254
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.70352446156794,
+              67.70361542742062
+            ],
+            [
+              67.75293032095091,
+              67.75300096187216
+            ]
+          ],
+          "seconds": 31.795837826000934
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              70.49131205178188,
+              70.4913972224522
+            ],
+            [
+              70.22145006280311,
+              70.22164250474185
+            ]
+          ],
+          "seconds": 31.990138655994087
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.44546768637682,
+              66.44555991943295
+            ],
+            [
+              66.43506999200203,
+              66.43516180318215
+            ]
+          ],
+          "seconds": 31.97136793500613
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_060",
+      "widths": {
+        "input_w_um": 82.384264,
+        "bias_leaf_w_um": 60.992396,
+        "mirror_out_w_um": 20.584071,
+        "cascode_w_um": 77.685887
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.91806906784501,
+              66.91812532897694
+            ],
+            [
+              66.81155696816549,
+              66.81161457824874
+            ]
+          ],
+          "seconds": 32.120836305999546
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.20013937264899,
+              66.20034748119666
+            ],
+            [
+              66.21820631202192,
+              66.21827532889117
+            ]
+          ],
+          "seconds": 31.98350457700144
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              69.7772493247731,
+              69.7773159078123
+            ],
+            [
+              69.41297528780552,
+              69.41301532502621
+            ]
+          ],
+          "seconds": 32.3189315769996
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.88195141094313,
+              64.88204374384267
+            ],
+            [
+              64.8646757165428,
+              64.86475968939192
+            ]
+          ],
+          "seconds": 31.89620261599339
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_061",
+      "widths": {
+        "input_w_um": 99.846606,
+        "bias_leaf_w_um": 75.788825,
+        "mirror_out_w_um": 20.587826,
+        "cascode_w_um": 74.70589
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.06495999251108,
+              65.06510767007326
+            ],
+            [
+              64.95932676960665,
+              64.95935849257765
+            ]
+          ],
+          "seconds": 31.890908862002107
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.0983335329986,
+              64.09845810967455
+            ],
+            [
+              64.09614654611704,
+              64.09622854653672
+            ]
+          ],
+          "seconds": 32.125220197998715
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.00905864519412,
+              68.00925163608518
+            ],
+            [
+              67.64219110988827,
+              67.64239787432285
+            ]
+          ],
+          "seconds": 32.1196620419978
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              62.81824516874967,
+              62.818392944119154
+            ],
+            [
+              62.80159090854873,
+              62.80173192817608
+            ]
+          ],
+          "seconds": 31.84451826700024
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_062",
+      "widths": {
+        "input_w_um": 98.403928,
+        "bias_leaf_w_um": 87.714228,
+        "mirror_out_w_um": 20.258467,
+        "cascode_w_um": 88.957365
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.45438827270073,
+              65.45457873660416
+            ],
+            [
+              65.31870186609741,
+              65.3188269077633
+            ]
+          ],
+          "seconds": 32.85025804500037
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.42729153974325,
+              64.42739255060397
+            ],
+            [
+              64.39780698710726,
+              64.39790733920779
+            ]
+          ],
+          "seconds": 32.102016237993666
+        },
+        "H": {
+          "base": "FAIL",
+          "phase_pairs": [
+            [
+              68.8252756388828,
+              68.8252888168538
+            ],
+            [
+              68.38687548510998,
+              68.38693645177561
+            ]
+          ],
+          "seconds": 31.886160327001562
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.13272361239311,
+              63.132868993412316
+            ],
+            [
+              63.109865677877636,
+              63.10999599801332
+            ]
+          ],
+          "seconds": 32.0376899039984
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_063",
+      "widths": {
+        "input_w_um": 96.665445,
+        "bias_leaf_w_um": 75.347426,
+        "mirror_out_w_um": 20.379744,
+        "cascode_w_um": 81.813277
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.55651199698443,
+              65.55660817301356
+            ],
+            [
+              65.43729975781551,
+              65.43733960477869
+            ]
+          ],
+          "seconds": 32.21248647699758
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              64.59725645190294,
+              64.59733783341856
+            ],
+            [
+              64.586224544303,
+              64.58623990527637
+            ]
+          ],
+          "seconds": 32.11527027199918
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              68.68168240932387,
+              68.68168489493993
+            ],
+            [
+              68.28150828240807,
+              68.28151160156689
+            ]
+          ],
+          "seconds": 32.01013452799816
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              63.309108344235796,
+              63.309146618202206
+            ],
+            [
+              63.28956515072788,
+              63.289592644006945
+            ]
+          ],
+          "seconds": 32.12568019600076
+        }
+      }
+    },
+    {
+      "id": "geom_lhs_064",
+      "widths": {
+        "input_w_um": 82.574064,
+        "bias_leaf_w_um": 61.557079,
+        "mirror_out_w_um": 20.272109,
+        "cascode_w_um": 82.406842
+      },
+      "corners": {
+        "N": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              67.17047753240668,
+              67.17058025704436
+            ],
+            [
+              67.05610365139079,
+              67.05631604156052
+            ]
+          ],
+          "seconds": 32.08315359300832
+        },
+        "T": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              66.41956167880637,
+              66.4196243016861
+            ],
+            [
+              66.42888131810149,
+              66.4289835684127
+            ]
+          ],
+          "seconds": 32.10463166099362
+        },
+        "H": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              70.14342794496186,
+              70.1434853705334
+            ],
+            [
+              69.7580902889397,
+              69.75815655355694
+            ]
+          ],
+          "seconds": 31.911770298997
+        },
+        "P": {
+          "base": "PASS",
+          "phase_pairs": [
+            [
+              65.11780519318997,
+              65.11791739979502
+            ],
+            [
+              65.09884642532573,
+              65.09896934488141
+            ]
+          ],
+          "seconds": 31.979243857000256
+        }
+      }
+    }
+  ],
+  "fixed": "HPTN",
+  "reference_sha256": "550b7266fb31acba728b131ffb14b8306d70075c19aa78bfa280991a4f0e6b25"
+}

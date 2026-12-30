@@ -1,0 +1,45 @@
+{
+  "profiles": {
+    "standard": "reltol=1e-5 vntol=1e-8 abstol=1e-13",
+    "refined": "reltol=1e-6 vntol=1e-9 abstol=1e-14"
+  },
+  "tracking_limit_v": 0.001,
+  "current_relative_tolerance": 0.1,
+  "power_limit_w": 0.0005,
+  "inputs": {
+    "single": [
+      0.45,
+      0.46
+    ],
+    "miller": [
+      1.0,
+      1.01
+    ]
+  },
+  "feedback_components": {
+    "standard": {
+      "ldc_h": 1000000000.0,
+      "cac_f": 0.001
+    },
+    "refined": {
+      "ldc_h": 10000000000.0,
+      "cac_f": 0.01
+    }
+  },
+  "points_per_decade": {
+    "standard": 200,
+    "refined": 400
+  },
+  "ac_agreement": {
+    "gain_db": 0.05,
+    "ugf_relative": 0.01,
+    "pm_deg": 0.5,
+    "node_v": 1e-05
+  },
+  "ac_targets": {
+    "gain_db_min": 55.0,
+    "ugf_hz_min": 10000000.0,
+    "estimated_pm_deg_min": 60.0,
+    "dc_step_gain_error_max": 0.02
+  }
+}

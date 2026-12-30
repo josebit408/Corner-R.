@@ -1,0 +1,106 @@
+@TITLE@
+.lib "@LIBRARY@" @PROCESS@
+.option scale=1e-6 numdgt=12 @OPTIONS@
+.temp @TEMPERATURE@
+* Case 044 | SKY130A mixed feed | dimensions in micrometers
+.subckt bias_network vdd vss pbias vcas
+XRmf0 vdd mftap1 vss sky130_fd_pr__res_high_po_1p41 L=34.11500
+XRmf1 mftap1 mftap2 vss sky130_fd_pr__res_high_po_1p41 L=34.11500
+XRmf2 mftap2 mftap3 vss sky130_fd_pr__res_high_po_1p41 L=34.11500
+XRmf3 mftap3 mftap4 vss sky130_fd_pr__res_high_po_1p41 L=34.11500
+XRmf4 mftap4 nref vss sky130_fd_pr__res_xhigh_po W=1.41 L=14.31000 mult=1
+XNR nref nref vss vss sky130_fd_pr__nfet_01v8 W=10 L=2 nf=1
+XRVB_1 vdd vcas vss sky130_fd_pr__res_xhigh_po W=1.41 L=35.15000 mult=1
+XNB vcas vcas vss vss sky130_fd_pr__nfet_01v8 W=2.5 L=2 nf=1
+XLO nsink nref vss vss sky130_fd_pr__nfet_01v8 W=10 L=2 nf=1
+XCAS pbias vcas nsink vss sky130_fd_pr__nfet_01v8 W=10 L=2 nf=1
+XRTOP_1 vdd n_RTOP_1 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_2 n_RTOP_1 n_RTOP_2 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_3 n_RTOP_2 n_RTOP_3 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_4 n_RTOP_3 n_RTOP_4 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_5 n_RTOP_4 n_RTOP_5 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_6 n_RTOP_5 n_RTOP_6 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_7 n_RTOP_6 n_RTOP_7 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_8 n_RTOP_7 n_RTOP_8 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_9 n_RTOP_8 n_RTOP_9 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_10 n_RTOP_9 n_RTOP_10 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_11 n_RTOP_10 n_RTOP_11 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_12 n_RTOP_11 n_RTOP_12 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRTOP_13 n_RTOP_12 tap vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_1 tap n_RBOT_1 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_2 n_RBOT_1 n_RBOT_2 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_3 n_RBOT_2 n_RBOT_3 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_4 n_RBOT_3 n_RBOT_4 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_5 n_RBOT_4 n_RBOT_5 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_6 n_RBOT_5 n_RBOT_6 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_7 n_RBOT_6 n_RBOT_7 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_8 n_RBOT_7 n_RBOT_8 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_9 n_RBOT_8 n_RBOT_9 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_10 n_RBOT_9 n_RBOT_10 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_11 n_RBOT_10 n_RBOT_11 vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XRBOT_12 n_RBOT_11 vss vss sky130_fd_pr__res_xhigh_po W=1.41 L=27.03500 mult=1
+XSH nref tap sdeg vss sky130_fd_pr__nfet_01v8 W=2.5 L=2 nf=1
+XRDEG_1 sdeg vss vss sky130_fd_pr__res_xhigh_po W=1.41 L=8.09000 mult=1
+.ends bias_network
+VDD vdd 0 @VDD@
+VIN inp 0 @INPUT@
+Vsen pbias sink 0
+Xbias vdd 0 sink vcas bias_network
+.subckt cornerrepair_ota2 inp inm out vdd vss vcas pbias
+X1 nleft inp tail vdd sky130_fd_pr__pfet_01v8 W=85.510289 L=2 nf=1
+X1p1 nleft inp tail vdd sky130_fd_pr__pfet_01v8 W=85.510289 L=2 nf=1
+X2 out inm tail vdd sky130_fd_pr__pfet_01v8 W=85.510289 L=2 nf=1
+X2p1 out inm tail vdd sky130_fd_pr__pfet_01v8 W=85.510289 L=2 nf=1
+X3 nleft nleft vss vss sky130_fd_pr__nfet_01v8 W=20 L=4 nf=1
+X4 ncas nleft vss vss sky130_fd_pr__nfet_01v8 W=20.38894 L=4 nf=1
+X5 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p4 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p1 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p5 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p2 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p6 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p3 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X5p7 tail pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X6 pbias pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X6p1 pbias pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X6p2 pbias pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X6p3 pbias pbias vdd vdd sky130_fd_pr__pfet_01v8 W=67.055073 L=2 nf=1
+X7 out vcas ncas vss sky130_fd_pr__nfet_01v8 W=85.347735 L=1 nf=1
+.ends cornerrepair_ota2
+Xamp inp out out vdd 0 vcas pbias cornerrepair_ota2
+CL out 0 2.5p
+.control
+set noaskquit
+set numdgt=12
+op
+let cr_vin_v = v(inp)
+print cr_vin_v
+let cr_vdd_v = v(vdd)
+print cr_vdd_v
+let cr_out_v = v(out)
+print cr_out_v
+let cr_power_w = -i(vdd)*v(vdd)
+print cr_power_w
+let cr_sink_a = i(vsen)
+print cr_sink_a
+let cr_pbias_v = v(pbias)
+print cr_pbias_v
+let cr_vcas_v = v(vcas)
+print cr_vcas_v
+let cr_delivered_a = i(vsen)
+print cr_delivered_a
+let cr_cas_margin_v = abs(@m.xbias.xcas.msky130_fd_pr__nfet_01v8[vds])-abs(@m.xbias.xcas.msky130_fd_pr__nfet_01v8[vdsat])
+print cr_cas_margin_v
+let cr_cas_forward_v = v(sink)-v(xbias.nsink)
+print cr_cas_forward_v
+let cr_lo_margin_v = abs(@m.xbias.xlo.msky130_fd_pr__nfet_01v8[vds])-abs(@m.xbias.xlo.msky130_fd_pr__nfet_01v8[vdsat])
+print cr_lo_margin_v
+let cr_lo_forward_v = v(xbias.nsink)
+print cr_lo_forward_v
+let cr_m7_margin_v = abs(@m.xamp.x7.msky130_fd_pr__nfet_01v8[vds])-abs(@m.xamp.x7.msky130_fd_pr__nfet_01v8[vdsat])
+print cr_m7_margin_v
+let cr_m7_forward_v = v(out)-v(xamp.ncas)
+print cr_m7_forward_v
+quit
+.endc
+.end

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the CornerRepair code or measurement tables."
+title: "CornerRepair: PVT screening and bounded repair for SKY130A analog amplifiers"
+type: software
+authors:
+  - given-names: "Jose Luis"
+    family-names: "Zaragoza Calderon"
+    name-suffix: "Jr."
+keywords:
+  - analog circuit design
+  - design automation
+  - SKY130A
+  - ngspice
+  - PVT verification
+  - discrete optimization

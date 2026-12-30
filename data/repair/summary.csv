@@ -1,0 +1,6 @@
+method,starts,initial_pass,initial_fail,initial_unverified,recovered,final_pass,distinct_repairs,unresolved,logical_calls,logical_DC,logical_AC,logical_STEP,outside_final_pass_grids,distinct_keys
+cap2,6,2,4,0,2,4,2,0,2116,900,856,360,316,2102
+cap3,6,2,4,0,3,5,3,0,2588,1092,1046,450,338,2574
+cap4,6,2,4,0,4,6,3,0,3038,1272,1226,540,338,2574
+hard_gate,6,2,4,0,4,6,3,0,2974,1236,1198,540,274,2524
+adaptive,6,2,4,0,4,6,3,0,2952,1224,1188,540,252,2502

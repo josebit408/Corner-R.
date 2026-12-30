@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="378" viewBox="0 0 1056 378" role="img">
+<title>H1 repair outcomes by allowed radius and trial order</title>
+<desc>Two hot failures recovered locally. The two cold failures required larger radii. Two other starts passed without repair. Calls include every accepted grid.</desc>
+<rect width="1056" height="378" rx="14" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" text-anchor="start" font-size="24" font-weight="700" fill="#102d44">Which failures did a larger search recover?</text>
+<text x="1027" y="34" text-anchor="end" font-size="14" font-weight="700" fill="#006c5e">H1   /   DEVELOPMENT REPLAY</text>
+<text x="347" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Hot UGF</text>
+<rect x="245" y="85" width="204" height="2" rx="1" fill="#ccdae2"/>
+<text x="561" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Cold phase margin</text>
+<rect x="459" y="85" width="204" height="2" rx="1" fill="#ccdae2"/>
+<text x="775" y="73" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Passed initially</text>
+<rect x="673" y="85" width="204" height="2" rx="1" fill="#ccdae2"/>
+<text x="28" y="113" text-anchor="start" font-size="17" font-weight="700" fill="#445e70">Search policy</text>
+<text x="1027" y="113" text-anchor="end" font-size="17" font-weight="700" fill="#445e70">Logical calls</text>
+<text x="294" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H01</text>
+<text x="401" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H02</text>
+<text x="508" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H03</text>
+<text x="615" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H06</text>
+<text x="722" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H04</text>
+<text x="829" y="113" text-anchor="middle" font-size="16" font-weight="400" fill="#445e70">H05</text>
+<text x="28" y="152" text-anchor="start" font-size="18" font-weight="400" fill="#102d44">Two local moves</text>
+<rect x="245" y="125" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="294" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="352" y="125" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="401" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="459" y="125" width="97" height="40" rx="5" fill="#fce8d5"/>
+<text x="508" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#954415">Fail</text>
+<rect x="566" y="125" width="97" height="40" rx="5" fill="#fce8d5"/>
+<text x="615" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#954415">Fail</text>
+<rect x="673" y="125" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="722" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<rect x="780" y="125" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="829" y="151" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<text x="1027" y="152" text-anchor="end" font-size="20" font-weight="700" fill="#102d44">2,116</text>
+<text x="28" y="201" text-anchor="start" font-size="18" font-weight="400" fill="#102d44">Extend to radius 3</text>
+<rect x="245" y="174" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="294" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="352" y="174" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="401" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="459" y="174" width="97" height="40" rx="5" fill="#fce8d5"/>
+<text x="508" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#954415">Fail</text>
+<rect x="566" y="174" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="615" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="673" y="174" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="722" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<rect x="780" y="174" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="829" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<text x="1027" y="201" text-anchor="end" font-size="20" font-weight="700" fill="#102d44">2,588</text>
+<text x="28" y="250" text-anchor="start" font-size="18" font-weight="400" fill="#102d44">Extend to radius 4</text>
+<rect x="245" y="223" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="294" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="352" y="223" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="401" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="459" y="223" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="508" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="566" y="223" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="615" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="673" y="223" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="722" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<rect x="780" y="223" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="829" y="249" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<text x="1027" y="250" text-anchor="end" font-size="20" font-weight="700" fill="#102d44">3,038</text>
+<text x="28" y="299" text-anchor="start" font-size="18" font-weight="700" fill="#006c5e">Adaptive radius</text>
+<rect x="245" y="272" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="294" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="352" y="272" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="401" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="459" y="272" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="508" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="566" y="272" width="97" height="40" rx="5" fill="#d4efe8"/>
+<text x="615" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#006c5e">Repaired</text>
+<rect x="673" y="272" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="722" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<rect x="780" y="272" width="97" height="40" rx="5" fill="#e1eaf1"/>
+<text x="829" y="298" text-anchor="middle" font-size="16" font-weight="700" fill="#445e70">Pass</text>
+<text x="1027" y="299" text-anchor="end" font-size="20" font-weight="700" fill="#006c5e">2,952</text>
+<rect x="28" y="328" width="999" height="1" rx="0" fill="#ccdae2"/>
+<text x="28" y="357" text-anchor="start" font-size="17" font-weight="400" fill="#445e70">Every pass requires 45 PVT points. H03 and H06 reached the same repaired size at 2.00 pF.</text>
+</g>
+</svg>

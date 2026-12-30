@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "cohort": [
+    [
+      "S01",
+      "single",
+      15,
+      9
+    ],
+    [
+      "M01",
+      "miller",
+      6,
+      12
+    ],
+    [
+      "S02",
+      "single",
+      18,
+      7
+    ],
+    [
+      "M02",
+      "miller",
+      10,
+      6
+    ]
+  ],
+  "bounds": {
+    "single": [
+      [
+        13,
+        20
+      ],
+      [
+        6,
+        10
+      ]
+    ],
+    "miller": [
+      [
+        6,
+        10
+      ],
+      [
+        5,
+        12
+      ]
+    ]
+  },
+  "max_rounds": 2,
+  "max_calls_per_arm": 950,
+  "methods": [
+    "maximin",
+    "coordinate"
+  ],
+  "default_active_hours": 12
+}

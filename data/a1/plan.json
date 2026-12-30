@@ -1,0 +1,17 @@
+{
+  "id": "A1",
+  "question": "Does the first-poll radius decision reduce logical calls without losing full-grid recoveries relative to progressive radius four?",
+  "topology": "single",
+  "units": [[15,6],[16,6],[16,8]],
+  "loads_fF": [1900,2625],
+  "methods": ["cap2","cap3","cap4","hard_gate","adaptive"],
+  "primary": ["adaptive","cap4"],
+  "logical_calls_per_arm": 950,
+  "session_hours": 3,
+  "study_hours": 12,
+  "screen": [["sf",1.71,85],["fs",1.71,-20],["fs",1.89,-20]],
+  "reuse_prior_jobs": false,
+  "acceptance": "45 complete DC/AC/follower-step points, 450 jobs with paired profiles",
+  "denominator": "All confirmed initial failures at the assigned load. Separately report original unverified starts and unresolved repairs.",
+  "calls": "Requests within each start and method after exact local deduplication. Always charge the common prefix. Report per-policy deduplication separately."
+}

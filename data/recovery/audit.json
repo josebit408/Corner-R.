@@ -1,0 +1,49 @@
+{
+  "archive_sha256": "e733934491e443b586b77d8e8449f3578f23100ff2d7cb21b58cb46d985088ca",
+  "runner_digest": "4ae09bde6486063f9dcbdeb83891a776a51ce2183e2d365dad83680313e47fba",
+  "jobs": 2784,
+  "shared_by_case": {
+    "S01": 450,
+    "M01": 56,
+    "S02": 450,
+    "M02": 56
+  },
+  "job_types": {
+    "DC": 1128,
+    "AC": 1116,
+    "STEP": 540
+  },
+  "omitted_traces": 1656,
+  "session_seconds": 30858.759876522,
+  "solver_seconds": 30829.363415606906,
+  "outcomes": {
+    "maximin": {
+      "starts": 4,
+      "initial_fail": 2,
+      "initial_pass": 2,
+      "original_unverified": 0,
+      "unresolved_repairs": 0,
+      "recovered": 2,
+      "recovery": 1.0,
+      "logical_calls": 1898
+    },
+    "coordinate": {
+      "starts": 4,
+      "initial_fail": 2,
+      "initial_pass": 2,
+      "original_unverified": 0,
+      "unresolved_repairs": 0,
+      "recovered": 2,
+      "recovery": 1.0,
+      "logical_calls": 1898
+    }
+  },
+  "tables": {
+    "M01.jsonl": "97ee6fdf9c1933f9ae21a25f1e322f30240d0dac6fa51acfb15802ea0953a345",
+    "M02.jsonl": "a26c55c11ce3e63616b644e4b1b18266db8336ca8c6860ba74cf7a07fd663906",
+    "S01.jsonl": "bc9d5b2dac53e844edc960b124ab1226819a2933e970b48708202e83036fdbbd",
+    "S02.jsonl": "e76a1b9322fb6e71e136f0f18efb1cff8f085de536cc0fd41d2f7a4c5a8388b7",
+    "designs.csv": "b6d943567272d44dc0c1520b0ae9bbfe561d8a35f65a35b28ef9d03e40f474c8",
+    "points.csv": "195950e43d53adbecfd962b1393f72cd2a1e3c32a7ce95979f4366d80e681ff2"
+  }
+}

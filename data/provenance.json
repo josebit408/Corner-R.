@@ -1,0 +1,25 @@
+{
+  "scope": "Two physical-bias schematic controls. Includes prior DC and AC work.",
+  "session_seconds": 9122.652674068999,
+  "new_solver_seconds": 9112.317023889997,
+  "ngspice": "45.2",
+  "pdk": "SKY130A",
+  "pdk_revision": "e884c4dcbf65101721529572ab6584f254e4f551",
+  "ngspice_sha256": "25b6a73fafd9b489b92347a6c55fe307db502c1638f53d7d0bf439b5f7c65e38",
+  "library_sha256": "5efa041a988893c1a3580d0ecd57870ea3146b27741c7d42b56baaa336b9549e",
+  "model_hashes": {
+    "sky130_fd_pr__model__linear.model.spice": "881a81256ed63b136e126ccf25fa1aeb5829ed4f5de50835fed2315c7ab55da7",
+    "sky130_fd_pr__res_xhigh_po.model.spice": "de3ce358904404dc3aa11f8dc84500638557dd5fe4b5988e07c9e280fc9d6e78",
+    "sky130_fd_pr__res_high_po_1p41.model.spice": "10e284a92450c4e6f7cb0662d3580f156bf8f037aa99991a7f04ba24399aad1d"
+  },
+  "source_archives_sha256": {
+    "grid": "cba87fb91e48f7963a07ec19cf058eedb40021099ca0411986c1950cd17fc8fc",
+    "dc": "475eb0d26e9f8cab170d9a06ddf95b582da2fc179cc881a261e631dbdac79924",
+    "ac": "aca0928c76ce3313fcf6b8c45a62d1f48b0f1aa71de42585f2c4ffa3094c6f52"
+  },
+  "tables_sha256": {
+    "miller.jsonl": "c876c982b4623508caaca3564d8419e8e629ed2228d1c80ca00b1d5ba9dee1d8",
+    "points.csv": "f4caa2334373a26da019c17224d49a6575516505994751ca107b2a3a270a3fb0",
+    "single.jsonl": "91703282817b5d9d462dd3a4965f360962e58a1254310c4ed2ec70a185482333"
+  }
+}

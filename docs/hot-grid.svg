@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="474" viewBox="0 0 1040 474" role="img">
+<title>Minimum unity-gain frequency at 85 °C, in megahertz</title>
+<desc>Rows are SKY130A process corners. Columns are supply voltages. Amber indicates the six single-stage values between 10 and 10.5 MHz.</desc>
+<rect width="1040" height="474" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#102b42">
+<text x="34" y="46" font-size="30" fill="#102b42" font-weight="700" text-anchor="start">Unity-gain frequency at 85 °C</text>
+<text x="1006" y="44" font-size="18" fill="#43657b" font-weight="700" text-anchor="end">SKY130A   /   MHz</text>
+<rect x="34" y="66" width="972" height="1" rx="0" fill="#ccdce5"/>
+<text x="34" y="105" font-size="22" fill="#102b42" font-weight="700" text-anchor="start">Single-stage OTA</text>
+<text x="34" y="141" font-size="15" fill="#4c6375" font-weight="700" text-anchor="start">PVT</text>
+<text x="157" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.71 V</text>
+<text x="295" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.80 V</text>
+<text x="433" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.89 V</text>
+<text x="34" y="181" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">TT</text>
+<rect x="91" y="154" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="157" y="181" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.389</text>
+<rect x="229" y="154" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="295" y="181" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.634</text>
+<rect x="367" y="154" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="433" y="181" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.786</text>
+<text x="34" y="228" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">SS</text>
+<rect x="91" y="201" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="157" y="228" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.510</text>
+<rect x="229" y="201" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="295" y="228" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.791</text>
+<rect x="367" y="201" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="433" y="228" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.971</text>
+<text x="34" y="275" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">FF</text>
+<rect x="91" y="248" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="157" y="275" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.187</text>
+<rect x="229" y="248" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="295" y="275" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.391</text>
+<rect x="367" y="248" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="433" y="275" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.510</text>
+<text x="34" y="322" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">SF</text>
+<rect x="91" y="295" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="157" y="322" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.148</text>
+<rect x="229" y="295" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="295" y="322" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.336</text>
+<rect x="367" y="295" width="132" height="41" rx="5" fill="#ffe2a9"/>
+<text x="433" y="322" font-size="19" fill="#793e06" font-weight="600" text-anchor="middle">10.434</text>
+<text x="34" y="369" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">FS</text>
+<rect x="91" y="342" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="157" y="369" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.556</text>
+<rect x="229" y="342" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="295" y="369" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">10.859</text>
+<rect x="367" y="342" width="132" height="41" rx="5" fill="#c3ebe6"/>
+<text x="433" y="369" font-size="19" fill="#075550" font-weight="600" text-anchor="middle">11.064</text>
+<text x="542" y="105" font-size="22" fill="#102b42" font-weight="700" text-anchor="start">Miller OTA</text>
+<text x="542" y="141" font-size="15" fill="#4c6375" font-weight="700" text-anchor="start">PVT</text>
+<text x="665" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.71 V</text>
+<text x="803" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.80 V</text>
+<text x="941" y="141" font-size="17" fill="#4c6375" font-weight="600" text-anchor="middle">1.89 V</text>
+<text x="542" y="181" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">TT</text>
+<rect x="599" y="154" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="665" y="181" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.437</text>
+<rect x="737" y="154" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="803" y="181" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.918</text>
+<rect x="875" y="154" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="941" y="181" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">15.299</text>
+<text x="542" y="228" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">SS</text>
+<rect x="599" y="201" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="665" y="228" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.327</text>
+<rect x="737" y="201" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="803" y="228" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.883</text>
+<rect x="875" y="201" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="941" y="228" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">15.333</text>
+<text x="542" y="275" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">FF</text>
+<rect x="599" y="248" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="665" y="275" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.439</text>
+<rect x="737" y="248" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="803" y="275" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.839</text>
+<rect x="875" y="248" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="941" y="275" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">15.146</text>
+<text x="542" y="322" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">SF</text>
+<rect x="599" y="295" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="665" y="322" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.091</text>
+<rect x="737" y="295" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="803" y="322" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.530</text>
+<rect x="875" y="295" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="941" y="322" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.833</text>
+<text x="542" y="369" font-size="18" fill="#102b42" font-weight="700" text-anchor="start">FS</text>
+<rect x="599" y="342" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="665" y="369" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">14.525</text>
+<rect x="737" y="342" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="803" y="369" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">15.082</text>
+<rect x="875" y="342" width="132" height="41" rx="5" fill="#11695f"/>
+<text x="941" y="369" font-size="19" fill="#ffffff" font-weight="600" text-anchor="middle">15.548</text>
+<rect x="34" y="403" width="972" height="1" rx="0" fill="#ccdce5"/>
+<rect x="34" y="428" width="17" height="17" rx="3" fill="#ffe2a9"/>
+<text x="60" y="443" font-size="17" fill="#344f61" font-weight="400" text-anchor="start">10 to &lt;10.5</text>
+<rect x="201" y="428" width="17" height="17" rx="3" fill="#c3ebe6"/>
+<text x="227" y="443" font-size="17" fill="#344f61" font-weight="400" text-anchor="start">10.5 to &lt;12</text>
+<rect x="374" y="428" width="17" height="17" rx="3" fill="#11695f"/>
+<text x="400" y="443" font-size="17" fill="#344f61" font-weight="400" text-anchor="start">12 or higher</text>
+<text x="1006" y="443" font-size="18" fill="#102b42" font-weight="700" text-anchor="end">Pass limit   ≥ 10 MHz</text>
+</g>
+</svg>

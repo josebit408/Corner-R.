@@ -1,0 +1,7 @@
+start,load_fF,initial,adaptive_jump,cap4_final,adaptive_final,recovery_delta,cap4_calls,adaptive_calls,calls_saved,DC_saved,AC_saved,STEP_saved,charged_solver_s_saved
+H01,2500,FAIL,,PASS,PASS,0,506,506,0,0,0,0,0.0
+H02,2550,FAIL,,PASS,PASS,0,506,506,0,0,0,0,0.0
+H03,2000,FAIL,4,PASS,PASS,0,570,506,64,36,28,0,529.334515
+H04,2500,PASS,,PASS,PASS,0,450,450,0,0,0,0,0.0
+H05,2550,PASS,,PASS,PASS,0,450,450,0,0,0,0,0.0
+H06,2000,FAIL,3,PASS,PASS,0,556,534,22,12,10,0,190.073353
